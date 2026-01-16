@@ -1,2 +1,3 @@
-# my-first-repo
-my first GitHub project
+hello
+this is my first GitHub project repository
+created by Emmanuel.
